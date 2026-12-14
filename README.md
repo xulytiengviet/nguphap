@@ -1,16 +1,16 @@
-# Ngữ pháp & ma trận tiếng Việt — VLM 1.0
+# Ngữ pháp & ma trận tiếng Việt — VLM 1.1
 
 Một trang tham chiếu kỹ thuật lâu dài cho xử lý chữ Quốc ngữ, ngữ âm, âm tiết, từ vựng, NLP và AI trong hệ sinh thái CVNSS4.0.
 
 - [Trang HTML nguồn](index.html)
 - Địa chỉ dự kiến sau khi bật GitHub Pages: https://xulytiengviet.github.io/nguphap/
-- Phiên bản nội dung: 1.0 — 14/12/2026.
+- Phiên bản nội dung: 1.1 — 14/12/2026.
 
 ## Nội dung
 
-13 chương: tổng kiểm kê; Unicode và dấu; âm vị; thanh điệu; vần và âm tiết; từ vựng; NLP; văn bản và corpus; đối chiếu Quan thoại; ma trận ứng dụng/KPI; CVNSS4.0 và Base27; checklist; nguồn tham khảo.
+Phần A gồm 6 chương theo giáo trình Bùi Minh Toán (chủ biên), Nguyễn Thị Lương (2008), NXB Đại học Sư phạm; có dẫn số trang in, bảng đối chiếu từ loại/UPOS, ma trận dán nhãn ba bình diện và 15 mục checklist ngữ pháp bổ sung. Phần B giữ 13 chương kỹ thuật: tổng kiểm kê; Unicode và dấu; âm vị; thanh điệu; vần và âm tiết; từ vựng; NLP; văn bản và corpus; đối chiếu Quan thoại; ma trận ứng dụng/KPI; CVNSS4.0 và Base27; checklist; nguồn tham khảo.
 
-Trang có 49 dòng kiểm kê, bảng 72 dạng nguyên âm, công cụ kiểm tra Unicode, mô phỏng sinh ứng viên âm tiết, tính dung lượng ID trit/bit và embedding, 48 mục checklist lưu cục bộ, tải CSV và checklist. Các số liệu công bố, mốc tham chiếu và mục tiêu dự án được phân biệt rõ.
+Trang có 49 dòng kiểm kê, bảng 72 dạng nguyên âm, công cụ kiểm tra Unicode, mô phỏng sinh ứng viên âm tiết, tính dung lượng ID trit/bit và embedding, 48 mục checklist kỹ thuật và 15 mục checklist ngữ pháp lưu cục bộ, tải CSV và checklist. Các số liệu công bố, mốc tham chiếu và mục tiêu dự án được phân biệt rõ.
 
 ## Sử dụng
 
@@ -19,6 +19,12 @@ Mở `index.html` bằng trình duyệt hiện đại. Không cần npm, backend
 ## Xuất bản GitHub Pages
 
 Trong repository, chọn **Settings → Pages → Build and deployment → Deploy from a branch**, chọn **main / (root)** rồi **Save**. Khi GitHub báo triển khai thành công, truy cập địa chỉ dự kiến trên. Không cần cấu hình Jekyll hoặc workflow riêng.
+
+## Nguồn và phạm vi
+
+- Nguồn ngữ pháp chính: *Giáo trình Ngữ pháp tiếng Việt* (2008), Bùi Minh Toán (chủ biên), Nguyễn Thị Lương, NXB Đại học Sư phạm. Bản người dùng cung cấp có 243 trang PDF, trang in thường bằng trang PDF trừ 1; lưu chiểu tháng 8/2008.
+- Chương I–VI lần lượt: tr. 9–21, 22–62, 63–109, 110–171, 172–207, 208–240. Nội dung diễn giải, không tái phát hành PDF.
+- Các số liệu ngữ âm, Unicode, âm tiết, lexicon và UD không được gán cho giáo trình. Các schema AI là đề xuất kỹ thuật. Bảng UPOS không ánh xạ 1:1 với từ loại giáo trình.
 
 ## Bảo trì
 
